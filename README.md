@@ -3,6 +3,7 @@
 A Go client library for interacting with the OpenSubtitles REST API and XML-RPC Upload API.
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/angelospk/opensubtitles-go.svg)](https://pkg.go.dev/github.com/angelospk/opensubtitles-go)
+<a href="https://deepwiki.com/angelospk/opensubtitles-go"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></a>
 <!-- Add other badges if desired (Build status, coverage, etc.) -->
 
 ## Features
